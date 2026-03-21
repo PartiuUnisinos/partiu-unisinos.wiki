@@ -67,3 +67,45 @@ Essas melhorias tornam o uso mais seguro e incentivam a adesão contínua dos es
 - Questões relacionadas à segurança entre usuários  
 - Necessidade de integração com sistemas externos  
 - Demanda por manutenção e suporte contínuo  
+
+---
+
+## 🧑‍💻 User Stories (MVP)
+
+### 🚗 US-001 – Cadastro de carona
+
+**Como** aluno motorista,  
+**quero** cadastrar minha rota e horário,  
+**para** encontrar colegas que precisem de carona e dividir custos.
+
+---
+
+### 👤 Persona
+Aluno motorista que deseja reduzir custos e/ou ter companhia no trajeto até a universidade.
+
+---
+
+### 🎯 Valor de negócio
+Permitir a criação de caronas, viabilizando a funcionalidade central da plataforma.
+
+---
+
+### ✅ Critérios de Aceite
+
+- O sistema deve permitir apenas usuários autenticados com e-mail institucional (@unisinos.br ou @edu.unisinos.br)  
+- O usuário deve informar:
+  - ponto de partida  
+  - destino (campus)  
+  - horário de saída  
+  - número de vagas disponíveis  
+- A carona cadastrada deve aparecer para outros usuários na busca  
+- O sistema deve exibir confirmação após o cadastro  
+
+---
+
+### 🏁 Definition of Done
+
+- Funcionalidade implementada no frontend e backend  
+- Dados persistidos no banco de dados  
+- Validações aplicadas corretamente  
+- Testada manualmente pelo time  
