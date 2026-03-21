@@ -12,6 +12,7 @@ As decisões são registradas utilizando o formato **ADR (Architecture Decision 
 
 Cada ADR segue o seguinte padrão:
 
+- **Título** - nome dado para documentar a ADR
 - **Contexto** – problema ou situação que motivou a decisão  
 - **Decisão** – escolha realizada pelo time  
 - **Justificativa** – razões que levaram à decisão  
@@ -30,18 +31,18 @@ Cada ADR segue o seguinte padrão:
 
 ## 📄 ADR-001 – Uso de Monorepo
 
-### 📌 Contexto
+### Contexto
 O projeto será desenvolvido por um time pequeno, com escopo acadêmico e foco em um MVP.
 
-### ✅ Decisão
+### Decisão
 Utilizar um monorepo contendo frontend e backend no mesmo repositório.
 
-### 💡 Justificativa
-- Simplifica organização e versionamento  
-- Facilita integração entre frontend e backend  
-- Reduz complexidade para o time  
+### Justificativa
+- Simplifica a organização e o versionamento  
+- Facilita a integração entre frontend e backend  
+- Reduz a complexidade para o time  
 
-### ⚖️ Consequências
+### Consequências
 
 **Positivas:**
 - Maior simplicidade no desenvolvimento  
@@ -49,24 +50,24 @@ Utilizar um monorepo contendo frontend e backend no mesmo repositório.
 
 **Negativas:**
 - Menor separação entre aplicações  
-- Pode dificultar escalabilidade futura  
+- Pode dificultar a escalabilidade futura  
 
 ---
 
-## ⚛️ ADR-002 – Uso de React no Frontend
+## 📄 ADR-002 – Uso de React no Frontend
 
-### 📌 Contexto
+### Contexto
 O sistema precisa de uma interface web interativa para os usuários.
 
-### ✅ Decisão
+### Decisão
 Utilizar React no desenvolvimento do frontend.
 
-### 💡 Justificativa
-- Interface dinâmica e reativa  
-- Componentização  
-- Grande comunidade e documentação  
+### Justificativa
+- Permite a criação de interfaces dinâmicas e reativas  
+- Facilita a componentização  
+- Possui grande comunidade e ampla documentação  
 
-### ⚖️ Consequências
+### Consequências
 
 **Positivas:**
 - Melhor experiência do usuário  
@@ -77,50 +78,50 @@ Utilizar React no desenvolvimento do frontend.
 
 ---
 
-## ⚙️ ADR-003 – Uso de Node.js com Express no Backend
+## 📄 ADR-003 – Uso de Node.js com Express no Backend
 
-### 📌 Contexto
-Necessidade de um backend simples para um MVP, com equipe reduzida.
+### Contexto
+Há a necessidade de um backend simples para um MVP, considerando uma equipe reduzida.
 
-### ✅ Decisão
+### Decisão
 Utilizar Node.js com Express.
 
-### 💡 Justificativa
+### Justificativa
 - Simples e rápido de desenvolver  
-- Mesma linguagem do frontend  
-- Fácil criação de APIs REST  
-- Open source e gratuito  
+- Permite o uso da mesma linguagem do frontend  
+- Facilita a criação de APIs REST  
+- É open source e gratuito  
 
-### ⚖️ Consequências
+### Consequências
 
 **Positivas:**
-- Desenvolvimento ágil  
-- Boa integração com React  
+- Desenvolvimento mais ágil  
+- Boa integração com o frontend em React  
 
 **Negativas:**
-- Menor estrutura nativa comparado a frameworks mais robustos  
+- Menor estrutura nativa em comparação com frameworks mais robustos  
 
 ---
 
-## 🔐 ADR-004 – Validação de usuários por e-mail institucional
+## 📄 ADR-004 – Validação de usuários por e-mail institucional
 
-### 📌 Contexto
+### Contexto
 A plataforma deve ser restrita a estudantes da universidade.
 
-### ✅ Decisão
+### Decisão
 Validar usuários por meio do domínio do e-mail institucional (ex: @edu.unisinos.br).
 
-### 💡 Justificativa
-- Solução simples e adequada para MVP  
+### Justificativa
+- Solução simples e adequada para um MVP  
 - Não exige integração com sistemas externos  
-- Implementação rápida  
+- Possui implementação rápida  
 
-### ⚖️ Consequências
+### Consequências
 
 **Positivas:**
 - Controle básico de acesso  
 - Baixa complexidade técnica  
 
 **Negativas:**
-- Não garante identidade real do usuário  
-- Pode exigir melhorias futuras (ex: verificação por código)  
+- Não garante a identidade real do usuário  
+- Pode exigir melhorias futuras (como verificação por código)  
