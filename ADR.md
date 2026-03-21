@@ -38,19 +38,10 @@ O projeto será desenvolvido por um time pequeno, com escopo acadêmico e foco e
 Utilizar um monorepo contendo frontend e backend no mesmo repositório.
 
 ### Justificativa
-- Simplifica a organização e o versionamento  
-- Facilita a integração entre frontend e backend  
-- Reduz a complexidade para o time  
+A adoção de um monorepo simplifica a organização e o versionamento do projeto, além de facilitar a integração entre frontend e backend. Essa abordagem também reduz a complexidade geral para o time, tornando o desenvolvimento mais acessível e eficiente no contexto de uma equipe pequena.
 
 ### Consequências
-
-**Positivas:**
-- Maior simplicidade no desenvolvimento  
-- Melhor visibilidade do projeto  
-
-**Negativas:**
-- Menor separação entre aplicações  
-- Pode dificultar a escalabilidade futura  
+Como aspectos positivos, há maior simplicidade no desenvolvimento e melhor visibilidade do projeto como um todo. Por outro lado, como aspecto negativo, há menor separação entre as aplicações, o que pode dificultar a escalabilidade em cenários futuros.
 
 ---
 
@@ -63,18 +54,11 @@ O sistema precisa de uma interface web interativa para os usuários.
 Utilizar React no desenvolvimento do frontend.
 
 ### Justificativa
-- Permite a criação de interfaces dinâmicas e reativas  
-- Facilita a componentização  
-- Possui grande comunidade e ampla documentação  
+O uso de React permite a criação de interfaces dinâmicas e reativas, além de facilitar a componentização da aplicação. Outro fator relevante é a existência de uma grande comunidade e ampla documentação, o que contribui para o desenvolvimento e manutenção do sistema.
 
 ### Consequências
+Como resultados positivos, espera-se uma melhor experiência do usuário e maior reutilização de componentes. Como ponto negativo, destaca-se a existência de uma curva de aprendizado inicial para o uso da tecnologia.
 
-**Positivas:**
-- Melhor experiência do usuário  
-- Reutilização de componentes  
-
-**Negativas:**
-- Curva de aprendizado inicial  
 
 ---
 
@@ -87,19 +71,10 @@ Há a necessidade de um backend simples para um MVP, considerando uma equipe red
 Utilizar Node.js com Express.
 
 ### Justificativa
-- Simples e rápido de desenvolver  
-- Permite o uso da mesma linguagem do frontend  
-- Facilita a criação de APIs REST  
-- É open source e gratuito  
+Essa escolha se deve à simplicidade e rapidez de desenvolvimento proporcionadas pela tecnologia, além da possibilidade de utilizar a mesma linguagem do frontend. Também facilita a criação de APIs REST e conta com o fato de ser uma solução open source e gratuita.
 
 ### Consequências
-
-**Positivas:**
-- Desenvolvimento mais ágil  
-- Boa integração com o frontend em React  
-
-**Negativas:**
-- Menor estrutura nativa em comparação com frameworks mais robustos  
+Como benefícios, há maior agilidade no desenvolvimento e boa integração com o frontend em React. Como limitação, destaca-se a menor estrutura nativa quando comparado a frameworks mais robustos.
 
 ---
 
@@ -112,16 +87,7 @@ A plataforma deve ser restrita a estudantes da universidade.
 Validar usuários por meio do domínio do e-mail institucional (ex: @edu.unisinos.br).
 
 ### Justificativa
-- Solução simples e adequada para um MVP  
-- Não exige integração com sistemas externos  
-- Possui implementação rápida  
+Trata-se de uma solução simples e adequada para o contexto de um MVP, que não exige integração com sistemas externos e possui implementação rápida, permitindo validar o acesso de forma eficiente sem aumentar a complexidade do sistema.
 
 ### Consequências
-
-**Positivas:**
-- Controle básico de acesso  
-- Baixa complexidade técnica  
-
-**Negativas:**
-- Não garante a identidade real do usuário  
-- Pode exigir melhorias futuras (como verificação por código)  
+Como pontos positivos, há um controle básico de acesso e baixa complexidade técnica. Como pontos negativos, essa abordagem não garante a identidade real do usuário e pode exigir melhorias futuras, como a implementação de verificação por código.
