@@ -12,7 +12,6 @@ Conectar estudantes que possuem carro com aqueles que precisam de carona, promov
 - [[Product Roadmap]]
 - [[Architecture (C4)]]
 - [[ADR]]
-- [[Project Board]]
 
 ## 🛠️ Organização do Projeto
 
