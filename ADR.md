@@ -22,15 +22,15 @@ Cada ADR segue o seguinte padrão:
 
 ## 📚 Lista de ADRs
 
-- [ADR-001: Uso de Monorepo](#adr-001-uso-de-monorepo)
-- [ADR-002: Uso de React no Frontend](#adr-002-uso-de-react-no-frontend)
-- [ADR-003: Uso de Node.js com Express no Backend](#adr-003-uso-de-nodejs-com-express-no-backend)
-- [ADR-004: Validação de usuários por e-mail institucional](#adr-004-validacao-de-usuarios-por-e-mail-institucional)
-- [ADR-005: Uso de PostgreSQL como banco de dados](#adr-005-uso-de-postgresql-como-banco-de-dados)
+- [ADR-001 - Uso de Monorepo](#adr-001---uso-de-monorepo)  
+- [ADR-002 - Uso de React no Frontend](#adr-002---uso-de-react-no-frontend)  
+- [ADR-003 - Uso de Node.js com Express no Backend](#adr-003---uso-de-nodejs-com-express-no-backend)  
+- [ADR-004 - Validação de usuários por e-mail institucional](#adr-004---validacao-de-usuarios-por-e-mail-institucional)  
+- [ADR-005 - Uso de PostgreSQL como banco de dados](#adr-005---uso-de-postgresql-como-banco-de-dados)
 
 ---
 
-## 📄 ADR-001: Uso de Monorepo
+## 📄 ADR-001 - Uso de Monorepo
 
 ### Contexto
 O projeto será desenvolvido por um time pequeno, com escopo acadêmico e foco em um MVP.
@@ -46,7 +46,7 @@ Como aspectos positivos, há maior simplicidade no desenvolvimento e melhor visi
 
 ---
 
-## 📄 ADR-002: Uso de React no Frontend
+## 📄 ADR-002 - Uso de React no Frontend
 
 ### Contexto
 O sistema precisa de uma interface web interativa para os usuários.
@@ -63,7 +63,7 @@ Como resultados positivos, espera-se uma melhor experiência do usuário e maior
 
 ---
 
-## 📄 ADR-003: Uso de Node.js com Express no Backend
+## 📄 ADR-003 - Uso de Node.js com Express no Backend
 
 ### Contexto
 Há a necessidade de um backend simples para um MVP, considerando uma equipe reduzida.
@@ -79,7 +79,7 @@ Como benefícios, há maior agilidade no desenvolvimento e boa integração com 
 
 ---
 
-## 📄 ADR-004: Validação de usuários por e-mail institucional
+## 📄 ADR-004 - Validação de usuários por e-mail institucional
 
 ### Contexto
 A plataforma deve ser restrita a estudantes da universidade.
@@ -95,7 +95,7 @@ Como pontos positivos, há um controle básico de acesso e baixa complexidade t�
 
 ---
 
-## 📄 ADR-005: Uso de PostgreSQL como banco de dados
+## 📄 ADR-005 - Uso de PostgreSQL como banco de dados
 
 ### Contexto
 O sistema necessita de um banco de dados para armazenar informações como usuários, caronas e avaliações.
