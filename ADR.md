@@ -22,11 +22,11 @@ Cada ADR segue o seguinte padrão:
 
 ## 📚 Lista de ADRs
 
-- [ADR-001: Uso de Monorepo](#adr-001--uso-de-monorepo)  
-- [ADR-002: Uso de React no Frontend](#adr-002--uso-de-react-no-frontend)  
-- [ADR-003: Uso de Node.js com Express no Backend](#adr-003--uso-de-nodejs-com-express-no-backend)  
-- [ADR-004: Validação de usuários por e-mail institucional](#adr-004--validação-de-usuários-por-e-mail-institucional)
-- [ADR-005: Uso de PostgreSQL como banco de dados](#adr-005--uso-de-postgresql-como-banco-de-dados)
+- [ADR-001: Uso de Monorepo](#adr-001-uso-de-monorepo)
+- [ADR-002: Uso de React no Frontend](#adr-002-uso-de-react-no-frontend)
+- [ADR-003: Uso de Node.js com Express no Backend](#adr-003-uso-de-nodejs-com-express-no-backend)
+- [ADR-004: Validação de usuários por e-mail institucional](#adr-004-validacao-de-usuarios-por-e-mail-institucional)
+- [ADR-005: Uso de PostgreSQL como banco de dados](#adr-005-uso-de-postgresql-como-banco-de-dados)
 
 ---
 
