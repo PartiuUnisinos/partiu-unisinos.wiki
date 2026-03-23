@@ -45,11 +45,4 @@ Nesse contexto:
 Além disso, as principais mudanças serão registradas no README do repositório, garantindo transparência e facilitando a consulta do histórico de evolução do projeto.
 
 ## 📚 Documentação
-A documentação do projeto será centralizada na Wiki do GitHub, que servirá como principal fonte de referência para o time. Essa abordagem permite manter as informações organizadas e acessíveis de forma colaborativa.
-
-Para complementar a documentação, o repositório contará com diretórios específicos, como:
-
-- docs/: materiais técnicos e conteúdos de apoio
-- adr/: registro das decisões arquiteturais (Architecture Decision Records)
-
-Dessa forma, garante-se uma estrutura clara, organizada e de fácil manutenção, apoiando tanto o desenvolvimento quanto a evolução contínua do projeto.
+A Wiki do GitHub foi adotada como principal fonte de documentação do projeto, centralizando as informações para evitar duplicidade e inconsistência. Diretórios complementares, como `docs/`, são utilizados para armazenar artefatos técnicos, como diagramas, mantendo a organização e facilitando a manutenção da documentação.
