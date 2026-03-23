@@ -95,15 +95,6 @@ As decisões arquiteturais do sistema estão documentadas na página de ADRs (Ar
 
 ---
 
-## 🎯 Considerações de Arquitetura
-
-- Arquitetura simples e adequada para MVP  
-- Separação clara entre frontend, backend e dados  
-- Baixo acoplamento entre componentes  
-- Facilidade de evolução para uma arquitetura mais robusta no futuro  
-
----
-
 ## 🚀 Evoluções futuras
 
 Com o crescimento do sistema, a arquitetura pode evoluir para:
