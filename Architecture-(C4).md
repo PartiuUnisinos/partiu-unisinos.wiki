@@ -90,12 +90,8 @@ O backend é organizado em módulos simples, alinhados com o escopo de um MVP.
 
 ## 🔗 Relação com ADRs
 
-As decisões arquiteturais do sistema estão documentadas nos seguintes ADRs:
-
-- ADR-001 – Uso de Monorepo  
-- ADR-002 – Uso de React no Frontend  
-- ADR-003 – Uso de Node.js com Express no Backend  
-- ADR-004 – Validação por e-mail institucional  
+As decisões arquiteturais do sistema estão documentadas na página de ADRs (Architecture Decision Records), onde são descritos o contexto, as decisões tomadas, suas justificativas e consequências, garantindo rastreabilidade e alinhamento técnico ao longo do projeto.
+[Verificar ADRs](https://github.com/PartiuUnisinos/partiu-unisinos/wiki/ADR#adr-004---validacao-de-usuarios-por-e-mail-institucional)
 
 ---
 
