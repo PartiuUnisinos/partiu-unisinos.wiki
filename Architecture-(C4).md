@@ -39,8 +39,6 @@ Responsável por:
 - visualização de caronas  
 - criação e solicitação de caronas  
 
-<img width="641" height="401" alt="nivel2" src="https://github.com/user-attachments/assets/08bdbc9f-11e3-4180-bf93-894f0cf5db65" />
-
 ---
 
 ### ⚙️ Backend (API – Node.js + Express)
@@ -69,6 +67,8 @@ Armazena:
 Utilizada para:
 - cálculo de rotas  
 - apoio na localização  
+
+<img width="641" height="401" alt="nivel2" src="https://github.com/user-attachments/assets/08bdbc9f-11e3-4180-bf93-894f0cf5db65" />
 
 ---
 
