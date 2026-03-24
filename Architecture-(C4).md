@@ -23,6 +23,8 @@ A plataforma conecta estudantes da Unisinos que desejam oferecer ou solicitar ca
 - A plataforma é restrita a estudantes com e-mail institucional  
 - A validação é feita por verificação de domínio (ex: @edu.unisinos.br)  
 
+<img width="581" height="251" alt="nivel1" src="https://github.com/user-attachments/assets/ac73688a-6215-4486-9633-ff93fa1db295" />
+
 ---
 
 ## 🧱 Nível 2 – Containers
@@ -36,6 +38,8 @@ Responsável por:
 - cadastro e login  
 - visualização de caronas  
 - criação e solicitação de caronas  
+
+<img width="641" height="401" alt="nivel2" src="https://github.com/user-attachments/assets/08bdbc9f-11e3-4180-bf93-894f0cf5db65" />
 
 ---
 
@@ -85,6 +89,8 @@ O backend é organizado em módulos simples, alinhados com o escopo de um MVP.
 
 - **Integration Module (Maps)**  
   Responsável pela comunicação com a API de mapas  
+
+<img width="710" height="451" alt="nivel3" src="https://github.com/user-attachments/assets/a73909ec-7d31-4c08-b67e-752f28860b8d" />
 
 ---
 
